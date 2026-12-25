@@ -40,24 +40,12 @@ export default defineConfig({
         clientsClaim: true,
         skipWaiting: true,
 
-        // Ne jamais conserver index.html dans le precache :
-        // il pourrait référencer des bundles supprimés lors d'un nouveau déploiement.
+        // Ne pas mettre les navigations en cache :
+        // Vercel doit toujours servir index.html et React Router gère les routes.
+        // Cela évite de réafficher une ancienne page après un déploiement.
         globPatterns: ["**/*.{js,css,ico,png,svg,woff,woff2,xml,txt}"],
         globIgnores: ["**/index.html"],
-
-        // Les navigations récupèrent toujours la dernière version du HTML.
-        // Cela évite qu'une PWA serve une ancienne page avec des fichiers JS/CSS absents.
         navigateFallback: null,
-        runtimeCaching: [
-          {
-            urlPattern: ({ request }) => request.mode === "navigate",
-            handler: "NetworkFirst",
-            options: {
-              cacheName: "booklira-pages",
-              networkTimeoutSeconds: 5,
-            },
-          },
-        ],
       },
     }),
   ],
