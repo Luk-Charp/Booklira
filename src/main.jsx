@@ -7,7 +7,7 @@ import App from './App.jsx'
 // Restaure immédiatement le dernier thème utilisé avant le premier rendu.
 try {
   const theme = localStorage.getItem("booklira-theme");
-  const themesAutorises = ["brown", "blue", "pink", "green", "yellow", "purple"];
+  const themesAutorises = ["brown", "blue", "pink", "green", "yellow", "purple", "cream"];
   if (themesAutorises.includes(theme)) {
     document.documentElement.dataset.theme = theme;
   }
