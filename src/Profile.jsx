@@ -33,6 +33,7 @@ const THEMES_AUTORISES = [
   "green",
   "yellow",
   "purple",
+  "cream",
 ];
 
 function Profile() {
@@ -1140,6 +1141,23 @@ function Profile() {
               <span className="profile-theme-name">Violet</span>
 
               {theme === "purple" && (
+                <span className="profile-theme-check">✓</span>
+              )}
+            </button>
+
+            <button
+              type="button"
+              className={`profile-theme-button ${theme === "cream" ? "active" : ""}`}
+              style={{ "--theme-color": "#d8b98c" }}
+              onClick={() => changerTheme("cream")}
+              disabled={themeEnCours}
+              aria-label="Thème crème"
+              title="Crème"
+            >
+              <span className="profile-theme-color"></span>
+              <span className="profile-theme-name">Crème</span>
+
+              {theme === "cream" && (
                 <span className="profile-theme-check">✓</span>
               )}
             </button>
