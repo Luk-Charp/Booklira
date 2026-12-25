@@ -187,6 +187,50 @@ html[data-theme="purple"] {
 }
 
 /* =========================================================
+   THÈME CLAIR
+========================================================= */
+
+/* 🤍 Crème — ivoire lumineux */
+html[data-theme="cream"] {
+  --color-bg: #f8f6f0;
+  --color-bg-elevated: #fffefa;
+  --color-bg-input: #f0ede5;
+
+  --color-text: #332f29;
+  --color-text-muted: #81796e;
+
+  --color-accent: #ad7749;
+  --color-accent-hover: #925f37;
+
+  --color-border: rgba(91, 75, 55, 0.14);
+
+  --color-a-lire: #b89a7b;
+  --color-en-cours: #c28b5b;
+  --color-lu: #82977a;
+
+  --color-danger: #b9685e;
+
+  --color-cover-placeholder-start: #eee7da;
+  --color-cover-placeholder-end: #dfd4c3;
+
+  --color-shadow: rgba(69, 54, 35, 0.09);
+  --color-overlay: rgba(91, 75, 55, 0.035);
+
+  --focus-ring: 0 0 0 3px rgba(173, 119, 73, 0.18);
+
+  color-scheme: light;
+}
+
+html[data-theme="cream"] body {
+  background-image:
+    radial-gradient(
+      circle at top left,
+      rgba(196, 160, 112, 0.09),
+      transparent 34%
+    );
+}
+
+/* =========================================================
    RESET
 ========================================================= */
 
