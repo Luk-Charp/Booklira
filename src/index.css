@@ -192,31 +192,31 @@ html[data-theme="purple"] {
 
 /* 🤍 Crème — ivoire lumineux */
 html[data-theme="cream"] {
-  --color-bg: #f8f6f0;
-  --color-bg-elevated: #fffefa;
-  --color-bg-input: #f0ede5;
+  --color-bg: #eee9df;
+  --color-bg-elevated: #f8f3e9;
+  --color-bg-input: #e6dfd2;
 
-  --color-text: #332f29;
-  --color-text-muted: #81796e;
+  --color-text: #352d25;
+  --color-text-muted: #776b5e;
 
-  --color-accent: #ad7749;
-  --color-accent-hover: #925f37;
+  --color-accent: #9f6b42;
+  --color-accent-hover: #845632;
 
-  --color-border: rgba(91, 75, 55, 0.14);
+  --color-border: rgba(82, 64, 43, 0.17);
 
-  --color-a-lire: #b89a7b;
-  --color-en-cours: #c28b5b;
-  --color-lu: #82977a;
+  --color-a-lire: #ad8c6b;
+  --color-en-cours: #b77d4e;
+  --color-lu: #788d70;
 
   --color-danger: #b9685e;
 
-  --color-cover-placeholder-start: #eee7da;
-  --color-cover-placeholder-end: #dfd4c3;
+  --color-cover-placeholder-start: #e2d7c6;
+  --color-cover-placeholder-end: #d3c4ae;
 
-  --color-shadow: rgba(69, 54, 35, 0.09);
-  --color-overlay: rgba(91, 75, 55, 0.035);
+  --color-shadow: rgba(69, 54, 35, 0.12);
+  --color-overlay: rgba(82, 64, 43, 0.045);
 
-  --focus-ring: 0 0 0 3px rgba(173, 119, 73, 0.18);
+  --focus-ring: 0 0 0 3px rgba(159, 107, 66, 0.20);
 
   color-scheme: light;
 }
@@ -225,7 +225,7 @@ html[data-theme="cream"] body {
   background-image:
     radial-gradient(
       circle at top left,
-      rgba(196, 160, 112, 0.09),
+      rgba(177, 139, 91, 0.10),
       transparent 34%
     );
 }
