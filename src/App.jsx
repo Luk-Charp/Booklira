@@ -28,6 +28,7 @@ const THEMES_AUTORISES = [
   "green",
   "yellow",
   "purple",
+  "cream",
 ];
 
 function NavIcon({ type }) {
